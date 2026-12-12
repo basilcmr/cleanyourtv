@@ -28,7 +28,7 @@ Update the code from upstream while keeping all of my custom changes:
 4. Verify with Gradle using Android Studio's JDK and local Android SDK:
    - `$env:JAVA_HOME = "C:\Program Files\Android\Android Studio\jbr"`
    - `$env:ANDROID_HOME = "$env:LOCALAPPDATA\Android\Sdk"`
-   - Run `.\gradlew.bat --no-daemon testReleaseUnitTest lintRelease assembleRelease` in `launcher/`.
+   - Run `.\gradlew.bat --no-daemon 1testReleaseUnitTest lintRelease assembleRelease` in `launcher/`.
    - Confirm zero lint errors, all unit tests pass, and `app-release.apk` is under 655,360 bytes.
 5. Commit the merge and summarize what upstream changes were brought in and what conflicts (if any) were resolved.
 ```
